@@ -126,3 +126,5 @@ I'm always open to discussing new projects, creative ideas, or opportunities to 
     <img src="https://github-profile-trophy.vercel.app/?username=jude4&theme=darkhub&no-frame=true" alt="GitHub Trophies" />
   </a>
 </p>
+
+[![CoderCard for @Jude](https://coderlegion.com/codercard/Jude.svg)](https://coderlegion.com/user/Jude?ref=6808&utm_source=codercard&utm_medium=embed)
