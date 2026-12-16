@@ -2,9 +2,9 @@
 <h3 align="center">Senior Software Engineer | Fintech & SaaS Specialist | AI Systems Enthusiast</h3>
 
 <p align="center">
-  
-  [![CoderCard for @Jude](https://coderlegion.com/codercard/Jude.svg)](https://coderlegion.com/user/Jude?ref=6808&utm_source=codercard&utm_medium=embed)
-  
+  <a href="https://coderlegion.com/user/Jude?ref=6808&utm_source=codercard&utm_medium=embed">
+    <img src="https://coderlegion.com/codercard/Jude.svg" alt="CoderCard for @Jude" />
+  </a>
 </p>
 
 <p align="center">
