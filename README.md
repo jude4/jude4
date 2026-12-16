@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=jude4&label=Profile%20views&color=0e75b6&style=flat" alt="jude4" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-brightgreen?style=flat&logo=github" alt="Status" />
 </p>
-
+[![CoderCard for @Jude](https://coderlegion.com/codercard/Jude.svg)](https://coderlegion.com/user/Jude?ref=6808&utm_source=codercard&utm_medium=embed)
 ---
 
 ## 👨‍💻 About Me
@@ -127,4 +127,4 @@ I'm always open to discussing new projects, creative ideas, or opportunities to 
   </a>
 </p>
 
-[![CoderCard for @Jude](https://coderlegion.com/codercard/Jude.svg)](https://coderlegion.com/user/Jude?ref=6808&utm_source=codercard&utm_medium=embed)
+
