@@ -1,7 +1,10 @@
 <h1 align="center">👋 Hi, I'm Ufuoma Jude Onohwosafe</h1>
 <h3 align="center">Senior Software Engineer | Fintech & SaaS Specialist | AI Systems Enthusiast</h3>
+
 <center>
+  
   [![CoderCard for @Jude](https://coderlegion.com/codercard/Jude.svg)](https://coderlegion.com/user/Jude?ref=6808&utm_source=codercard&utm_medium=embed)
+  
 </center>
 
 <p align="center">
